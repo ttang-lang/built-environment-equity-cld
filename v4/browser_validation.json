@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "testedUrl": "/built-environment-equity-cld/v4/ (local preview)",
+  "modelVersion": "2026-11-23.1",
+  "csvExportsChecked": [
+    "variables.csv",
+    "causal_links.csv",
+    "feedback_loops.csv",
+    "sources.csv",
+    "evidence_anchors.csv"
+  ],
+  "overview": {
+    "nodes": 33,
+    "edges": 68,
+    "loops": 5,
+    "geometry": {
+      "routes": 68,
+      "kinds": {
+        "orthogonal": 68
+      },
+      "nodeCrossings": [],
+      "obstacleCrossings": [],
+      "maximumBends": 4,
+      "totalSamples": 394
+    }
+  },
+  "evidencePanelsChecked": 68,
+  "isolatedLoopsChecked": [
+    "R5",
+    "B1",
+    "B2",
+    "B3",
+    "B5"
+  ],
+  "fiveSourcesVisible": true,
+  "editedEdge": "E05",
+  "runtimeAssets": 7,
+  "browserExceptions": []
+}

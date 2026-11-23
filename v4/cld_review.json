@@ -1,0 +1,67 @@
+{
+  "version": "2026-11-23.1",
+  "baseline": "2026-11-03.2",
+  "date": "2026-11-23",
+  "sourceIds": [
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "excludedBaselineSource": "S1",
+  "removedAnchorIds": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A35"
+  ],
+  "newAnchorIds": [
+    "A36"
+  ],
+  "removedNodes": {
+    "V02": "Resident decision-making influence lost its specified incoming and outgoing relationships after reassessment. Participatory institutions remain relevant to the interpretation of policy responses.",
+    "V35": "Neighbourhood socioeconomic resources lost both links in the sorting and political-influence pathway. Household income remains a distinct variable."
+  },
+  "removedEdges": {
+    "E01": "The retained passages do not establish the direction from neighbourhood socioeconomic composition to residents’ decision-making influence.",
+    "E02": "Participatory planning and funding recommendations do not establish that greater resident influence increases total investment in that neighbourhood.",
+    "E03": "The direction from chronic stress in a defined group to neighbourhood-level political influence lacks an independent basis in the retained passages.",
+    "E04": "The direct disposable-income to chronic-stress pathway lost its evidence. Housing and energy cost burdens remain explicit intermediate pathways.",
+    "E20": "The retained housing evidence does not specify how improvements in healthy housing affect rent for comparable units.",
+    "E22": "The retained papers do not establish a direct pathway from effective service access to local market rents.",
+    "E23": "The specific path from rent to neighbourhood-average socioeconomic resources depended on the excluded source.",
+    "E39": "The retained literature supports green spaces as places for social contact. The reverse pathway from cohesion to successful green-space maintenance lacks a retained passage.",
+    "E40": "The retained passages connect neglect with fear. They do not substantiate the separate direction from social cohesion to reduced physical disorder."
+  },
+  "removedLoops": {
+    "R1": "Cohesion and safety no longer closes because the cohesion-to-disorder link (E40) was removed.",
+    "R2": "Green-space stewardship loses the return link from cohesion to upkeep (E39).",
+    "R3": "Resources, voice and residential sorting loses the socioeconomic composition, influence and service-to-rent links (E01, E02, E22, E23).",
+    "R4": "Stress and constrained voice loses both stress-to-influence and influence-to-investment (E03, E02).",
+    "B4": "Amenity gains eroded by displacement loses the return path through collective stewardship (E39). Several housing and displacement links remain individually supported."
+  },
+  "reassessedEdges": {
+    "E05": "Recast as a conditional policy pathway. The green-space passage identifies maintenance and design as relevant to usability. The effect of an earmarked budget requires delivery.",
+    "E06": "Retained as a synthesis. Targeted services must address actual access barriers before expenditure changes effective access.",
+    "E21": "Reclassified as a synthesis. The housing review discusses property values and living costs after green upgrades. Local rent pass-through is a separate market assumption.",
+    "E31": "Retained on the housing-cost displacement pathway in the gentrification review, conditional on actual housing payments and protection.",
+    "E32": "Reclassified as a synthesis. Extending the discussion of social displacement to physically displaced residents requires disruption of established ties.",
+    "E33": "Reclassified as a synthesis. An involuntary move is assumed to increase persistent strain when loss of control or support continues after the move.",
+    "E38": "Retained as a reported mechanism. Two independent source passages discuss shared green spaces and social interaction.",
+    "E41": "Retained on the built-environment review’s account of visible neglect, fear and use of shared places.",
+    "E42": "Reclassified as a synthesis. A change in perceived safety must alter opportunities for sustained social contact before cohesion changes.",
+    "E77": "The gentrification review independently documents self-rated health as an outcome. The mapping from physical morbidity to a group difference remains a hypothesis.",
+    "E78": "The same independently documented outcome is used. A relationship between mental morbidity and the group difference requires assumptions about individual responses and the comparison group."
+  },
+  "counts": {
+    "variables": 33,
+    "links": 68,
+    "loops": 5,
+    "sources": 5
+  }
+}

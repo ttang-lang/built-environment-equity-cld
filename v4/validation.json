@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "modelVersion": "2026-11-23.1",
+  "variables": 33,
+  "links": 68,
+  "loops": 5,
+  "sources": 5,
+  "anchors": 28,
+  "signs": {
+    "R": 1,
+    "B": 4
+  },
+  "evidenceTypes": {
+    "policy": 13,
+    "synthesis": 20,
+    "reported": 23,
+    "association": 3,
+    "indicator": 7,
+    "definition": 2
+  },
+  "modelSha256": "8d819293052237be60c5a5f7a3850848d24299a0cc0b3836c048ff9b5da57672",
+  "checks": [
+    "All v3 links touching a withdrawn anchor have explicit decisions",
+    "All remaining references resolve",
+    "Unique directed links and valid signs",
+    "Every variable participates in the network",
+    "All highlighted paths close through their declared links and match their computed polarity",
+    "Active model checked for retired source, node and loop identifiers"
+  ]
+}
