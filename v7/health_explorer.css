@@ -1,0 +1,221 @@
+/* A compact index of pathways and a continuous, individually inspectable signed trace. */
+.explorer .tabs:has(#tab-health) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px 6px;
+  padding: 3px 12px 9px;
+}
+.explorer .tabs:has(#tab-health) button {
+  position: static;
+  min-width: 0;
+  border: 0;
+  border-radius: 4px;
+  padding: 7px 8px;
+  color: #435b60;
+  text-align: left;
+  white-space: normal;
+}
+.explorer .tabs:has(#tab-health) button:hover { background: #edf2ef; }
+.explorer .tabs:has(#tab-health) button[aria-selected="true"] { background: #dcebe6; color: #174e4c; }
+.explorer:has(#tab-health[aria-selected="true"]) .explorer-footer { display: none; }
+#healthList[hidden] { display: none; }
+#healthList { padding: 1px 5px 16px; }
+.health-outcome-group + .health-outcome-group { margin-top: 20px; }
+.health-equity-open, .health-map-return {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 10px;
+  border: 1px solid #a7c3b9;
+  border-radius: 5px;
+  color: #174e4c;
+  background: #e6f1eb;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 650;
+  text-align: left;
+  cursor: pointer;
+}
+.health-equity-open { width: 100%; margin: 0 0 14px; }
+.health-map-return { display: none; }
+.health-equity-open:hover, .health-map-return:hover { background: #d7e9df; }
+.health-equity-open:focus-visible, .health-map-return:focus-visible {
+  outline: 2px solid #14665e;
+  outline-offset: 2px;
+}
+.health-guide-actions { margin: 10px 0 14px; }
+.health-outcome-group h3 {
+  margin: 0 0 7px;
+  color: #345456;
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 700;
+}
+.health-gap-group { border-top: 1px solid #d5ded8; padding-top: 13px; }
+.health-group-type {
+  margin: -4px 0 7px;
+  font-size: 11px;
+  color: #625338;
+}
+.health-path-options { display: grid; gap: 4px; }
+.health-path-option {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 2px 7px;
+  width: 100%;
+  padding: 8px 10px;
+  background: #fff;
+  border: 1px solid #d5dfd9;
+  border-radius: 5px;
+  color: #1c3e42;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+}
+.health-path-option:hover,
+.health-path-option[aria-pressed="true"] {
+  border-color: #72a398;
+  background: #edf5f1;
+}
+.health-path-option[aria-pressed="true"] { box-shadow: inset 3px 0 #236b61; }
+.health-path-name { font-weight: 620; font-size: 12px; line-height: 1.4; }
+.health-path-option small { grid-column: 1; color: #536964; font-size: 11px; }
+.health-path-arrow { grid-column: 2; grid-row: 1 / span 2; align-self: center; color: #27665f; }
+.health-gap-group .health-path-option[aria-pressed="true"] { box-shadow: inset 3px 0 #936b33; }
+.health-list-back {
+  margin: 0 0 15px;
+  padding: 4px 0;
+  border: 0;
+  color: #245c53;
+  background: transparent;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 1.45;
+  cursor: pointer;
+}
+.health-list-back:hover { text-decoration: underline; }
+.health-conditional {
+  margin-top: 17px;
+  border-left: 2px solid #b99869;
+  padding: 1px 0 1px 11px;
+}
+.health-conditional h3 { margin: 0; }
+.health-conditional p { margin: 5px 0 0; }
+.health-trace-start { margin-top: 16px; }
+.health-trace ol { margin: 0; padding: 0; list-style: none; }
+.health-trace li { margin: 0; padding: 0; }
+.health-trace-node,
+.health-trace-link {
+  display: grid;
+  width: 100%;
+  min-height: 36px;
+  grid-template-columns: 19px minmax(0, 1fr);
+  gap: 6px;
+  align-items: center;
+  text-align: left;
+  background: transparent;
+  color: #254743;
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+.health-trace-node {
+  padding: 5px 7px 5px 0;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+.health-node-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  justify-self: center;
+  border: 2px solid #426e64;
+  background: #fff;
+}
+.health-trace li:last-child .health-node-dot { background: #426e64; }
+.health-trace-link {
+  position: relative;
+  grid-template-columns: 19px minmax(0, 1fr) auto;
+  padding: 4px 8px 4px 0;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.health-trace-link::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  top: -5px;
+  bottom: -5px;
+  left: 9px;
+  width: 1px;
+  background: #9eb4ab;
+}
+.health-step-sign {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  background: #fff;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 700;
+}
+.health-step-sign.positive { color: #17675f; }
+.health-step-sign.negative { color: #8e571c; }
+.health-step-info { color: #516760; }
+.health-step-info b { font-weight: 650; color: #34544e; }
+.health-step-delay { display: inline-block; font-weight: 600; white-space: nowrap; }
+.health-open { font-size: 13px; }
+.health-trace-link:hover, .health-trace-node:hover { background: #f0f5f1; }
+.health-net-sign {
+  margin: 14px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid #d8e2db;
+}
+.health-loop-context .health-path-option { margin: 5px 0; }
+.health-citations summary, .health-indicator-compare summary { cursor: pointer; color: #254d46; font-weight: 650; }
+.health-citations details[open] summary { margin-bottom: 12px; }
+.health-outcome-group button:focus-visible,
+.health-trace button:focus-visible,
+.health-path-back:focus-visible,
+.health-list-back:focus-visible,
+.health-loop-context button:focus-visible,
+.health-citations summary:focus-visible,
+.health-indicator-compare summary:focus-visible,
+.explorer .tabs:has(#tab-health) button:focus-visible {
+  outline: 2px solid #14665e;
+  outline-offset: 1px;
+}
+@media screen and (max-width: 760px) {
+  .health-map-return { display: inline-flex; min-height: 36px; }
+  .intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 9px;
+    align-items: start;
+  }
+  .intro p { max-width: none; font-size: 12px; line-height: 1.5; }
+  .intro .metrics {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: flex-start;
+    gap: 6px 14px;
+  }
+  .intro .metrics > div {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 4px;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+  }
+  .intro .metrics strong { font-family: var(--sans); font-size: 14px; }
+  .intro .metrics span { margin-top: 0; font-size: 10px; white-space: nowrap; }
+}

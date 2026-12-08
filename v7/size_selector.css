@@ -1,0 +1,87 @@
+.size-selector {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  flex: 1 0 100%;
+  min-width: 0;
+  gap: 7px 16px;
+  padding: 1px 0 9px;
+  border-bottom: 1px solid #d6e1d9;
+  color: #233e40;
+}
+.size-choice, .size-options {
+  display: inline-flex;
+  align-items: center;
+}
+.size-choice { gap: 12px; }
+.size-label { font-size: 13px; font-weight: 650; white-space: nowrap; }
+.size-options {
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid #bdcdc6;
+  border-radius: 7px;
+  background: #edf2ed;
+}
+.size-options a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 42px;
+  min-height: 31px;
+  padding: 3px 11px;
+  border-radius: 4px;
+  color: #294d49;
+  font-size: 13px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.size-options a:hover { background: #dae6df; color: #143f3c; }
+.size-options a[aria-current="page"] { color: #fff; background: #174e4c; }
+.size-options a:focus-visible, .size-original:focus-visible {
+  outline: 2px solid #136a64;
+  outline-offset: 3px;
+}
+.size-ai {
+  padding: 1px 3px;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .03em;
+}
+.size-context {
+  flex: 1 1 220px;
+  color: #425e58;
+  font-size: 12px;
+  line-height: 1.45;
+}
+.size-original {
+  margin-left: auto;
+  color: #355952;
+  font-size: 12px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.size-original:hover { color: #123e38; }
+.choice-list { border-top: 1px solid #d6e1d9; padding: 10px 0; }
+.choice-list summary { cursor: pointer; color: #245951; font-weight: 650; }
+.choice-list summary:focus-visible { outline: 2px solid #136a64; outline-offset: 3px; }
+.selection-entry { border-top: 1px solid #e1e9e4; margin-top: 10px; padding-top: 9px; }
+.selection-entry small { color: #425e58; line-height: 1.4; }
+.scope-label { color: #355952; font-size: 11px; font-weight: 650; }
+@media (max-width: 760px) {
+  .size-selector { gap: 5px 10px; }
+  .size-context { order: 2; flex-basis: 100%; font-size: 11px; }
+  .size-choice { gap: 8px; }
+  .size-original { font-size: 11px; }
+}
+@media (max-width: 440px) {
+  .size-selector { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+  .size-choice { grid-column: 1 / -1; }
+  .size-context { order: 0; }
+  .size-options a { min-height: 35px; }
+}
